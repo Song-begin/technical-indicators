@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>技术指标学习笔记</title>
+  <link rel="stylesheet" href="_vendor/vue.css">
+  <style>
+    .sidebar { width: 300px; }
+    .content { max-width: 860px; }
+    .markdown-section { font-size: 16px; line-height: 1.9; }
+    .markdown-section table { display: table; width: 100%; }
+  </style>
+</head>
+<body>
+  <div id="app">加载中…</div>
+  <script>
+    window.$docsify = {
+      name: '技术指标学习笔记',
+      homepage: '_home.md',
+      loadSidebar: true,
+      maxLevel: 3,
+      subMaxLevel: 2,
+      search: {
+        placeholder: '搜索文档…',
+        noData: '没有找到结果',
+        paths: 'auto',
+        depth: 3
+      },
+      copyCode: {},
+      notFoundPage: '找不到该页面，请从左侧目录重新选择。'
+    };
+  </script>
+  <script src="_vendor/docsify.min.js"></script>
+  <script src="_vendor/search.min.js"></script>
+</body>
+</html>
